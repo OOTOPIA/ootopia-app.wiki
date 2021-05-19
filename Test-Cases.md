@@ -20,7 +20,7 @@ The “mining” of OOz is made by content consumption
 **Then** an amount of OOz multiplied by time watched should be added to the user wallet  
 **And** a transaction should be registered in the transaction history  
 
-## Scenario: Share with content creator a part of OOz earned by watch
+## Scenario: Share with content creator a share of OOz earned by watch
 
 **Given** OOz amount received for watch a content  
 **When** it is received in the Wallet  

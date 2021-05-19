@@ -15,7 +15,7 @@ The “mining” of OOz is made by content consumption
 
 ## Scenario: Receiving OOz for watch Ootopian timeline videos
 
-**Given** a movie post a timeline from another user  
+**Given** a user watches a video post from another user  
 **When** it is played until the end  
 **Then** an amount of OOz multiplied by time watched should be added to the user wallet  
 **And** a transaction should be registered in the transaction history  

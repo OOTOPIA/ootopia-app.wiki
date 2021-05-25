@@ -35,7 +35,7 @@ The “mining” of OOz is made by content consumption
 **Then** an amount of OOz multiplied by time watched should be added to the user wallet based on new config change  
 **And** a transaction should be registered in the transaction history  
 
-| Multiplier for Watching | Movie minutes | OOz received | Rate Creator Share | Transfer to creator |
+| Multiplier for Watching | Movie seconds | OOz received | Rate Creator Share | Transfer to creator |
 |-------------------------|---------------|--------------|--------------------|---------------------|
-| 0.6 OOz /second         | 0:20          | 12 OOz       | 10%                | 1.2 OOz             |
+| 0.6 OOz /second         | 20            | 12 OOz       | 10%                | 1.2 OOz             |
 

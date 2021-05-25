@@ -11,7 +11,7 @@ The “mining” of OOz is made by content consumption
 
 **Given** a user watches a video post from another user  
 **When** it is not played until the end  
-**Then** any amount of OOz should be added to the user wallet  
+**Then** none amount of OOz should be added to the user wallet  
 
 ## Scenario: Receiving OOz for watch Ootopian timeline videos
 

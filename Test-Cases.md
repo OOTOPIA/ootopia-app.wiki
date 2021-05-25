@@ -29,7 +29,8 @@ The “mining” of OOz is made by content consumption
 
 ## Scenario: Change the variables of OOz distribution math
 
-**Given** a change in variables of OOz distribution logic in (database or retool)and a user watches a video post from another user  
+**Given** a change in variables of OOz distribution logic in (database or retool)  
+**And** a user watches a video post from another user  
 **When** it is played until the end  
 **Then** an amount of OOz multiplied by time watched should be added to the user wallet based on new config change  
 **And** a transaction should be registered in the transaction history  
